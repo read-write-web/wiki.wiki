@@ -1,5 +1,3 @@
-# Workshop **Weave the Web We Want** 
-
 L'assemblée Virtuelle & Stample présentent:
 * 4 jours d'atelier + 1 journée portes ouvertes, chez Mozilla Paris 25-29 Novembre 2013. 
 * 4 day workshop + 1 open day discussion, at Mozilla's offices in Paris 25-29 November 2013 .
