@@ -1,4 +1,5 @@
 Wiki space for the **Weave the Web We Want** Workshop at Mozilla's offices in Paris 25-29 November 2013 .
+
 Espace pour le Workshop **Weave the Web We Want** chez Mozilla Paris 25-29 Novembre 2013.
 
 * [Facebook page](https://www.facebook.com/events/671092682909995/)
