@@ -2,7 +2,7 @@ L'assemblée Virtuelle & Stample présentent:
 * 4 jours d'atelier + 1 journée portes ouvertes, chez Mozilla Paris 25 au 29  Novembre 2013 ( 9h-18h ) 
 * 4 day workshop + 1 open day discussion, at Mozilla's offices in Paris 25-29 November 2013 ( 9am to 6pm )
 
-Fondation Mozilla: [https://www.google.com/maps?q=+16+Bis+Boulevard+Montmartre,+75009+Paris&ie=UTF8&t=m&hnear=16+Boulevard+Montmartre,+75009+Paris,+%C3%8Ele-de-France,+France&z=16 16 Bis Boulevard Montmartre, 75009 Paris]
+Fondation Mozilla: [16 Bis Boulevard Montmartre, 75009 Paris](https://www.google.com/maps?q=+16+Bis+Boulevard+Montmartre,+75009+Paris&ie=UTF8&t=m&hnear=16+Boulevard+Montmartre,+75009+Paris,+%C3%8Ele-de-France,+France&z=16)
 
 See also:
 * [Facebook page](https://www.facebook.com/events/671092682909995/)
