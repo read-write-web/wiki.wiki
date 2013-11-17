@@ -13,7 +13,7 @@ See also:
 * 4 jours d'ateliers ouverts animés en continu pour une trentaine de développeurs et designeurs du lundi 25 novembre au jeudi 28 inclus. Objectif :  Faire émerger le web social : un réseau social distribué, sécurisé, planétaire, qui nous permette de reprendre le contrôle sur nos données, basé sur les idées d'autonomie radicale et de résilience maximale. A partir des travaux de Tim Berners Lee (l'inventeur du Web !). Inscription par mail en écrivant à [contact@assemblee-virtuelle.org](mailto:contact@assemblee-virtuelle.org).
 * Une journée portes ouvertes le vendredi 29 : les réalisations de la semaine seront présentées, elles donneront lieu à des tables rondes et à des débats ouverts. Les travaux et discussions s’articuleront autour de 3 axes :  Émancipation, intelligence collective & démocratie.
 
-Inscription ici-même, ou par mail en écrivant à [contact@assemblee-virtuelle.org](mailto:contact@assemblee-virtuelle.org).
+Inscription [sur framadate](http://framadate.org/studs.php?sondage=z6r15uwvgliwezvy), ou par mail en écrivant à [contact@assemblee-virtuelle.org](mailto:contact@assemblee-virtuelle.org).
 
 Sont invités à participer: chercheurs, enseignants, acteurs de la société civile, éditeurs, entreprises de toutes tailles — des startups aux grands groupes —, institutions publiques, organismes de défense de l'Internet et du Web libres…
 
@@ -23,7 +23,7 @@ Sont invités à participer: chercheurs, enseignants, acteurs de la société ci
 
 ### Workshop & Open Day
 
-* 4 days of workshop and open days for 30 developers and designers from Monday 25 November to Thursday 28 inclusive on how to create the social web: a global distributed secure social network allowing us to regain control of our data and and of our autonomy, following principles laid out by Tim Berners Lee, the inventor of the Web. If you want to participate, you can send a mail at [contact@assemblee-virtuelle.org](mailto:contact@assemblee-virtuelle.org)
+* 4 days of workshop and open days for 30 developers and designers from Monday 25 November to Thursday 28 inclusive on how to create the social web: a global distributed secure social network allowing us to regain control of our data and and of our autonomy, following principles laid out by Tim Berners Lee, the inventor of the Web. If you want to participate, you can [enter the times you'll be available on framadate](http://framadate.org/studs.php?sondage=z6r15uwvgliwezvy) or send a mail to [contact@assemblee-virtuelle.org](mailto:contact@assemblee-virtuelle.org)
 * Friday 29 Open Doors for a much larger community to present the achievements of the previous days followed by discussion. You can register on Facebook or by sending a mail to contact@assemblee-virtuelle.org. The sessions will turn around three major topics: autonomie, collective intelligence & democracy.
 Are invited to participate: Researchers, Teachers, civil society, editors, enterprises of all sizes ( from startups to larger groups), public institutions, defence organisms, defense of the internet and of the free web.
 
