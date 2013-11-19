@@ -5,6 +5,7 @@ _L’assemblée Virtuelle_ & _Stample_ présentent :
 Fondation Mozilla: [16 Bis Boulevard Montmartre, 75009 Paris](http://www.openstreetmap.org/#map=19/48.87195/2.34121)
 
 See also:
+* [Assemblée Virtuelle page](http://assemblee-virtuelle.org/drupal/Hackathon)
 * [Facebook page](https://www.facebook.com/events/671092682909995/)
 * [Sign up page](http://framadate.org/studs.php?sondage=z6r15uwvgliwezvy)
 
