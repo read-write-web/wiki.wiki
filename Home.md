@@ -20,7 +20,7 @@ This allows responsible individuals and organizations to :
 ##Stample Linked Data Platform
 To achieve these goals, Stample is developing a new generation of server application with the implementation of the LDP protocol for the publication and interaction of Linked Data on the Web. Furthermore we include WebID for secure and distributed authenticationd as well as Web Access Control (WAC) for the control of access also distributed, providing secure social web services.
 
-## repositories 
+## Repositories 
 * [rww-play](/stample/rww-play)  contains an LDP + WebID + WebAccessControl implementation based on Play. This is the core of the stample platform
 * [banana-rdf](/stample/banana-rdf) git repo contains a fork of the w3c Scala libraries that wrap efficiently the well known Java RDF libraries
 * [rdflib.js](/stample/rdflib.js) git repo contains a fork of the RDFlib JS libraries written by Tim Berners Lee's team at the W3C.
