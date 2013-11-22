@@ -9,7 +9,7 @@ We are building a secure social web platform, that will allow individuals and or
 
 It is based on W3C & IETF open standards:
 * Hyper Text Transfer Protocol (HTTP)
-* X509 and Transport Layer Security ( available in all browsers)
+* X509 and Transport Layer Security (available in all browsers)
 * WebID authentication
 * Web Access Control
 * Linked Data Platform's (RESTful Semantic Web)
