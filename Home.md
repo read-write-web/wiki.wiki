@@ -5,7 +5,7 @@ The Stample Wiki is the place to find an overview of all the projects, workshops
 We are building a secure social web platform, that will allow individuals and organisations to:
 * regain full control of their information
 * co-operate on a global scale without running into organisation boundaries
-* end fragmentation and duplication of information by linking it together
+* end fragmentation of information by linking rather than duplication
 
 It is based on W3C & IETF open standards:
 * Hyper Text Transfer Protocol (HTTP)
