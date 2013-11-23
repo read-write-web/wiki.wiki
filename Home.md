@@ -27,7 +27,7 @@ To achieve these goals, Stample is developing a new generation of server applica
 * [banana-rdf](/stample/banana-rdf) git repo contains a fork of the w3c Scala libraries that wrap efficiently the well known Java RDF libraries
 * [rdflib.js](/stample/rdflib.js) git repo contains a fork of the RDFlib JS libraries written by Tim Berners Lee's team at the W3C.
 
-##  Workshops
+##  #WWebWW Weave the Web We Want - Workshop du 25 au 29 novembre à Paris.
 
 The first workshop is happening at the Mozilla offices in Paris from 25-29 November 2013.
 See the [[Weave The Web We Want]] page. 
