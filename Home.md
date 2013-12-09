@@ -8,11 +8,11 @@ We are building a secure social web platform, that will allow individuals and or
 * end fragmentation of information by linking rather than duplication
 
 It is based on W3C & IETF open standards:
-* Hyper Text Transfer Protocol (HTTP)
-* X509 and Transport Layer Security (available in all browsers)
-* WebID authentication
-* Web Access Control
-* Linked Data Platform's (RESTful Semantic Web)
+* [Hyper Text Transfer Protocol](http://tools.ietf.org/html/rfc2616) (HTTP)
+* X509 and [Transport Layer Security](http://tools.ietf.org/html/rfc5246) (available in all browsers)
+* [WebID authentication over TLS](https://dvcs.w3.org/hg/WebID/raw-file/tip/spec/index.html)
+* [Web Access Control](http://www.w3.org/wiki/WebAccessControl)
+* [Linked Data Platform](https://dvcs.w3.org/hg/ldpwg/raw-file/default/ldp.html)'s (RESTful Semantic Web)
 
 We are part of a growing community implementing these standards. Others are [data.fm](data.fm) and [rww.io](rww.io). 
  
