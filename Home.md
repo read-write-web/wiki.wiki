@@ -27,7 +27,7 @@ To achieve these goals, Stample is developing a new generation of server applica
 ## Repositories 
 * [rww-play](/stample/rww-play)  contains an LDP + WebID + WebAccessControl implementation based on Play. This is the core of the stample platform
 * [banana-rdf](/stample/banana-rdf) git repo contains a fork of the w3c Scala libraries that wrap efficiently the well known Java RDF libraries
-* [rdflib.js](/stample/rdflib.js) git repo contains a fork of the RDFlib JS libraries written by Tim Berners Lee's team at the W3C.
+* [rdflib.js](/stample/rdflib.js) git repo contains a fork of the RDFlib JS libraries written by Tim Berners Lee's team at MIT.
 
 ##  Workshop - Weave the Web We Want - #WWebWW
 Our first workshop happened at the Mozilla offices in Paris between 25-29 November 2013.
