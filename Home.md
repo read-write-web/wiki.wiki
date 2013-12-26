@@ -33,5 +33,7 @@ To achieve these goals, Stample is developing a new generation of server applica
 
 Our first workshop took place at the Mozilla offices in Paris between 25-29 November 2013.
 The following video in French gives a nice overview of what went on there.
+
 [![ScreenShot](https://raw.github.com/wiki/stample/wiki/images/WeaveTheWebWeWant.jpg)](https://www.youtube.com/watch?v=k8yvu462yZ0)
+
 See the [[Weave The Web We Want]] page for more information. 
