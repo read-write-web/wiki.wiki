@@ -4,6 +4,12 @@ _L’assemblée Virtuelle_ & _Stample_ présentent :
 
 Fondation Mozilla: [16 Bis Boulevard Montmartre, 75009 Paris](http://www.openstreetmap.org/#map=19/48.87195/2.34121)
 
+The workshop is over now, and was a big success. It was our first one. 
+We hope to be organising new ones at regular intervals.
+Here is a video summary in French of what went on there:
+
+[![ScreenShot](https://raw.github.com/wiki/stample/wiki/images/WeaveTheWebWeWant.jpg)](https://www.youtube.com/watch?v=k8yvu462yZ0)
+
 See also:
 * [Sign up page](http://framadate.org/studs.php?sondage=z6r15uwvgliwezvy)
 * [Assemblée Virtuelle page](http://assemblee-virtuelle.org/drupal/Hackathon)
