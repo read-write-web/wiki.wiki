@@ -32,3 +32,5 @@ To achieve these goals, Stample is developing a new generation of server applica
 ##  Workshop - Weave the Web We Want - #WWebWW
 Our first workshop happened at the Mozilla offices in Paris between 25-29 November 2013.
 See the [[Weave The Web We Want]] page for more information. 
+[![ScreenShot](images/mozilla-workshop-small.jpg)](https://www.youtube.com/watch?v=k8yvu462yZ0)
+
