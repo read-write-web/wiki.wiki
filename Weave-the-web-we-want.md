@@ -35,6 +35,24 @@ Sont invités à participer: chercheurs, enseignants, acteurs de la société ci
 * Friday 29 Open Doors for a much larger community to present the achievements of the previous days followed by discussion. You can register on Facebook or by sending a mail to contact@assemblee-virtuelle.org. The sessions will turn around three major topics: autonomie, collective intelligence & democracy.
 Are invited to participate: Researchers, Teachers, civil society, editors, enterprises of all sizes ( from startups to larger groups), public institutions, defence organisms, defense of the internet and of the free web.
 
+## Organization
+
+* IRC channel: #stamble on https://webchat.freenode.net/ ( recommended IRC client XChat on Linux)
+* Mailing list: https://groups.google.com/forum/#!forum/stample
+
+## FAQ
+
+* Tasks list : see on each GitHub project 
+* specifications and objectives ?
+* roadmap
+
+* getting started page
+* architectural overview
+* HOW TO ?
+* economic model
+* there are several forks like stample/rww-play, "forked from read-write-web/rww-play" . where is the reference version ?
+* Why Play! framework and not Scalatra or even LiftWeb ?
+
 ## Improve this wiki
 
 To edit this page you need to sign up to [Github](/).
