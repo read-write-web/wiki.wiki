@@ -26,6 +26,5 @@ https://my-profile.eu
 ASN1 : Subject Alternative name
 
 Wiki FOAF+SSL
-
-
+http://www.w3.org/wiki/Foaf%2Bssl
 
