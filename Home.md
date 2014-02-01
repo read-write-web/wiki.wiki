@@ -14,6 +14,24 @@ It is based on W3C & IETF open standards:
 * [Web Access Control](http://www.w3.org/wiki/WebAccessControl)
 * [Linked Data Platform](https://dvcs.w3.org/hg/ldpwg/raw-file/default/ldp.html)'s (RESTful Semantic Web)
 
+## Organization
+
+* IRC channel: #stamble on https://webchat.freenode.net/ ( recommended IRC client XChat on Linux)
+* Mailing list: https://groups.google.com/forum/#!forum/stample
+
+## FAQ
+
+* Tasks list : see on each GitHub project 
+* specifications and objectives ?
+* roadmap
+
+* getting started page
+* architectural overview
+* HOW TO ?
+* economic model
+* there are several forks like stample/rww-play, "forked from read-write-web/rww-play" . where is the reference version ?
+* Why Play! framework and not Scalatra or even LiftWeb ?
+
 
 We are part of a growing community implementing these standards. Others are [data.fm](data.fm) and [rww.io](rww.io). 
  
