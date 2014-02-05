@@ -16,7 +16,7 @@ It is based on W3C & IETF open standards:
 
 ## Organization
 
-* IRC channel: #stamble on https://webchat.freenode.net/ ( recommended IRC client XChat on Linux)
+* IRC channel: #stample on https://webchat.freenode.net/ ( recommended IRC client XChat on Linux)
 * Mailing list: https://groups.google.com/forum/#!forum/stample
 
 ## FAQ
