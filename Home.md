@@ -45,7 +45,7 @@ To achieve these goals, Stample is developing a new generation of server applica
 ## Repositories 
 * [rww-play](/stample/rww-play)  contains an LDP + WebID + WebAccessControl implementation based on Play. This is the core of the stample platform
 * [banana-rdf](/stample/banana-rdf) git repo contains a fork of the w3c Scala libraries that wrap efficiently the well known Java RDF libraries
-* [rdflib.js](/stample/rdflib.js) git repo contains a fork of the RDFlib JS libraries written by Tim Berners Lee's team at MIT.
+* [rdflib-pg-extension](/stample/rdflib-pg-extension) git repo contains a fork of the RDFlib JS libraries enhanced with a PointedGraph implementation.
 * [react-foaf](/stample/react-foaf) is a git repo that shows how one can write a JS client to display FOAF files on the internet. This will also show interactions with rww-play.
 
 ##  Workshop - Weave the Web We Want
