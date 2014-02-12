@@ -31,8 +31,10 @@ front-end : [react foaf](https://github.com/stample/react-foaf/issues) ;
 * **getting started**
 * **architectural overview**
 * **economic model**
-* **rationale for technical choice**s
+* **rationale for technical choices**
+
 **Why WebID-TLS ?**
+
 cf Chapter 2 "Identity and authentication on the Web" in Andrei Vlad Sambra's thesis [Data Ownership and Interoperability for a Decentralized Social Semantic Web](http://myprofile-project.org/thesis/manuscript_en.pdf)
 
 **Why Play! framework ?**
