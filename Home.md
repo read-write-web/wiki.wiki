@@ -21,10 +21,14 @@ It is based on W3C & IETF open standards:
 
 ## FAQ
 
-* Tasks list : see on each GitHub project 
-* specifications and objectives ?
-* roadmap
+* Tasks list : see on each GitHub project : 
+back-end : [rww-play](https://github.com/stample/rww-play/issues) ;
+front-end : [react foaf](https://github.com/stample/react-foaf/issues) ; 
 
+
+* specifications and objectives
+* features
+* roadmap
 * getting started page
 * architectural overview
 * HOW TO ?
