@@ -25,16 +25,20 @@ It is based on W3C & IETF open standards:
 back-end : [rww-play](https://github.com/stample/rww-play/issues) ;
 front-end : [react foaf](https://github.com/stample/react-foaf/issues) ; 
 
+* **specifications and objective**s
+* **features**
+* **roadmap**
+* **getting started**
+* **architectural overview**
+* **economic model**
+* **rationale for technical choice**s
+**Why WebID-TLS ?**
+cf Chapter 2 "Identity and authentication on the Web" in Andrei Vlad Sambra's thesis [Data Ownership and Interoperability for a Decentralized Social Semantic Web](http://myprofile-project.org/thesis/manuscript_en.pdf)
 
-* specifications and objectives
-* features
-* roadmap
-* getting started page
-* architectural overview
-* HOW TO ?
-* economic model
-* there are several forks like stample/rww-play, "forked from read-write-web/rww-play" . where is the reference version ?
-* Why Play! framework and not Scalatra or even LiftWeb ?
+**Why Play! framework ?**
+
+**Why are there several forks ?**
+like stample/rww-play, "forked from read-write-web/rww-play" ? where is the reference version ?
 
 
 We are part of a growing community implementing these standards. Others are [data.fm](data.fm) and [rww.io](rww.io). 
