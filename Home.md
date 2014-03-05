@@ -16,7 +16,7 @@ It is based on W3C & IETF open standards:
 
 ## Organization
 
-* IRC channel: #stample on https://webchat.freenode.net/ ( recommended IRC client XChat on Linux)
+* IRC channel: #stample on https://webchat.freenode.net/ ( recommended IRC client XChat on Linux, Pidgin on Windows)
 * Mailing list: https://groups.google.com/forum/#!forum/stample
 
 ## FAQ
@@ -38,6 +38,7 @@ front-end : [react foaf](https://github.com/stample/react-foaf/issues) ;
 cf Chapter 2 "Identity and authentication on the Web" in Andrei Vlad Sambra's thesis [Data Ownership and Interoperability for a Decentralized Social Semantic Web](http://myprofile-project.org/thesis/manuscript_en.pdf)
 
 **Why Play! framework ?**
+ compared to Scalatra and Lift, other Scala web frameworks, it has the largest user base
 
 **Why are there several forks ?**
 like stample/rww-play, "forked from read-write-web/rww-play" ? where is the reference version ?
