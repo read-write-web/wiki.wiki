@@ -1,4 +1,4 @@
-The Stample Wiki is the place to find an overview of all the projects, workshops and other happenings going on with the Stample community.
+The Read-Write-Web Wiki is the place to find an overview of all the projects, workshops and other happenings going on with the Stample community.
 
 ##Overview
 
@@ -16,7 +16,7 @@ It is based on W3C & IETF open standards:
 
 ## Organization
 
-* IRC channel: #stample on https://webchat.freenode.net/ ( recommended IRC client XChat on Linux, Pidgin on Windows)
+* IRC channel: #rww on https://webchat.freenode.net/ ( recommended IRC client XChat on Linux, Pidgin on Windows)
 * Mailing list: https://groups.google.com/forum/#!forum/stample
 
 ## FAQ
@@ -38,26 +38,23 @@ front-end : [react foaf](https://github.com/stample/react-foaf/issues) ;
 cf Chapter 2 "Identity and authentication on the Web" in Andrei Vlad Sambra's thesis [Data Ownership and Interoperability for a Decentralized Social Semantic Web](http://myprofile-project.org/thesis/manuscript_en.pdf)
 
 **Why Play! framework ?**
- compared to Scalatra and Lift, other Scala web frameworks, it has the largest user base
-
-**Why are there several forks ?**
-like stample/rww-play, "forked from read-write-web/rww-play" ? where is the reference version ?
+ compared to Scalatra and Lift, other Scala web frameworks, it has the largest user base, is built on Akka an actor framework, and has all the tools needed for a Web2.0 application
 
 
 We are part of a growing community implementing these standards. Others are [data.fm](data.fm) and [rww.io](rww.io). 
  
-Stample is entirely Open Source. The backend is written in Scala for maximum efficiency. The front end consists of Javascript libraries that can interpret and write to data stores on the web using LinkedData.
+Read-Write-Web is entirely Open Source. The backend is written in Scala for maximum efficiency. The front end consists of Javascript libraries that can interpret and write to data stores on the web using LinkedData.
 
 A very good overview of the technology used here is Andrei Vlad Sambra's thesis [Data Ownership and Interoperability for a Decentralized Social Semantic Web](http://myprofile-project.org/thesis/manuscript_en.pdf)
 
 ##Stample Linked Data Platform
-To achieve these goals, Stample is developing a new generation of server application with the implementation of the LDP protocol for the publication and interaction of Linked Data on the Web. Furthermore we include WebID for secure and distributed authenticationd as well as Web Access Control (WAC) for the control of access also distributed, providing secure social web services.
+To achieve these goals, we are developing a new generation of server application with the implementation of the LDP protocol for the publication and interaction of Linked Data on the Web. Furthermore we include WebID for secure and distributed authentication as well as Web Access Control (WAC) for the control of access also distributed, providing secure social web services.
 
 ## Repositories 
-* [rww-play](/stample/rww-play)  contains an LDP + WebID + WebAccessControl implementation based on Play. This is the core of the stample platform
-* [banana-rdf](/stample/banana-rdf) git repo contains a fork of the w3c Scala libraries that wrap efficiently the well known Java RDF libraries
-* [rdflib-pg-extension](/stample/rdflib-pg-extension) git repo contains a fork of the RDFlib JS libraries enhanced with a PointedGraph implementation.
-* [react-foaf](/stample/react-foaf) is a git repo that shows how one can write a JS client to display FOAF files on the internet. This will also show interactions with rww-play.
+* [rww-play](/read-write-web/rww-play)  contains an LDP + WebID + WebAccessControl implementation based on Play. This is the core of the stample platform
+* [banana-rdf](/read-write-web/banana-rdf) git repo contains a fork of the w3c Scala libraries that wrap efficiently the well known Java RDF libraries
+* [rdflib-pg-extension](/read-write-web/rdflib-pg-extension) git repo contains a fork of the RDFlib JS libraries enhanced with a PointedGraph implementation.
+* [react-foaf](/read-write-web/react-foaf) is a git repo that shows how one can write a JS client to display FOAF files on the internet. This will also show interactions with rww-play.
 
 ##  Workshop - Weave the Web We Want
 
