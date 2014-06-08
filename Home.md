@@ -1,4 +1,4 @@
-The Read-Write-Web Wiki is the place to find an overview of all the projects, workshops and other happenings going on with the Stample community.
+The Read-Write-Web Wiki is the place to find an overview of all the projects, workshops and other happenings going on here. 
 
 ##Overview
 
@@ -17,15 +17,16 @@ It is based on W3C & IETF open standards:
 ## Organization
 
 * IRC channel: #rww on https://webchat.freenode.net/ ( recommended IRC client XChat on Linux, Pidgin on Windows)
-* Mailing list: https://groups.google.com/forum/#!forum/stample
+* Mailing list: [co-operating-systems mailing list on google groups](https://groups.google.com/forum/?fromgroups#!forum/co-operating-systems)
 
 ## FAQ
 
 * Tasks list : see on each GitHub project : 
-back-end : [rww-play](https://github.com/stample/rww-play/issues) ;
-front-end : [react foaf](https://github.com/stample/react-foaf/issues) ; 
+back-end : [rww-play](https://github.com/read-write-web/rww-play/issues) ;
+front-end : [react foaf](https://github.com/read-write-web/react-foaf/issues) ; 
 
 * **specifications and objective**s
+  Check the [rww-play RoadMap](/read-write-web/rww-play/wiki/RoadMap)
 * **features**
 * **roadmap**
 * **getting started**
@@ -61,6 +62,6 @@ To achieve these goals, we are developing a new generation of server application
 Our first workshop took place at the Mozilla offices in Paris between 25-29 November 2013.
 The following video in French gives a nice overview of what went on there.
 
-[![ScreenShot](https://raw.github.com/wiki/stample/wiki/images/WeaveTheWebWeWant.jpg)](https://www.youtube.com/watch?v=k8yvu462yZ0)
+[![ScreenShot](https://raw.github.com/wiki/read-write-web/wiki/images/WeaveTheWebWeWant.jpg)](https://www.youtube.com/watch?v=k8yvu462yZ0)
 
 See the [[Weave The Web We Want]] page for more information. 
