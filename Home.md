@@ -21,12 +21,10 @@ It is based on W3C & IETF open standards:
 
 ## FAQ
 
-* Tasks list : see on each GitHub project : 
+* **Tasks list** : see on each GitHub project : 
 back-end : [rww-play](https://github.com/read-write-web/rww-play/issues) ;
 front-end : [react foaf](https://github.com/read-write-web/react-foaf/issues) ; 
-
-* **specifications and objective**s
-  Check the [rww-play RoadMap](/read-write-web/rww-play/wiki/RoadMap)
+* **specifications and objectives** : Check the [rww-play RoadMap](/read-write-web/rww-play/wiki/RoadMap)
 * **features**
 * **roadmap**
 * **getting started**
