@@ -46,7 +46,7 @@ Read-Write-Web is entirely Open Source. The backend is written in Scala for maxi
 
 A very good overview of the technology used here is Andrei Vlad Sambra's thesis [Data Ownership and Interoperability for a Decentralized Social Semantic Web](http://myprofile-project.org/thesis/manuscript_en.pdf)
 
-##Stample Linked Data Platform
+##Linked Data Platform
 To achieve these goals, we are developing a new generation of server application with the implementation of the LDP protocol for the publication and interaction of Linked Data on the Web. Furthermore we include WebID for secure and distributed authentication as well as Web Access Control (WAC) for the control of access also distributed, providing secure social web services.
 
 ## Repositories 
