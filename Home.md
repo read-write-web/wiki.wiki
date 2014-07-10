@@ -55,6 +55,8 @@ To achieve these goals, we are developing a new generation of server application
 * [rdflib-pg-extension](/read-write-web/rdflib-pg-extension) git repo contains a fork of the RDFlib JS libraries enhanced with a PointedGraph implementation.
 * [react-foaf](/read-write-web/react-foaf) is a git repo that shows how one can write a JS client to display FOAF files on the internet. This will also show interactions with rww-play.
 
+# Events
+
 ##  Workshop - Weave the Web We Want
 
 Our first workshop took place at the Mozilla offices in Paris between 25-29 November 2013.
@@ -63,3 +65,7 @@ The following video in French gives a nice overview of what went on there.
 [![ScreenShot](https://raw.github.com/wiki/read-write-web/wiki/images/WeaveTheWebWeWant.jpg)](https://www.youtube.com/watch?v=k8yvu462yZ0)
 
 See the [[Weave The Web We Want]] page for more information. 
+
+## French Ministry of Culture: Reestablishing trust in the Web
+
+Le 21 Mai au Ministere de la Culture dans le cadre du projet "Silicon Vallois a eu lieu une journée « les enjeux du Web 3.0 dans le secteur culturel – Rétablir la confiance dans le Web ». [Les enregistrements](http://cblog.culture.fr/en-video-les-enjeux-du-web-3-0-dans-le-secteur-culturel-retablir-la-confiance-dans-le-web/) devraient permettre aux différents acteurs de prendre l'envergure du projet. 
