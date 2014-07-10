@@ -68,4 +68,4 @@ See the [[Weave The Web We Want]] page for more information.
 
 ## French Ministry of Culture: Reestablishing trust in the Web
 
-Le 21 Mai au Ministere de la Culture dans le cadre du projet "Silicon Vallois a eu lieu une journée « les enjeux du Web 3.0 dans le secteur culturel – Rétablir la confiance dans le Web ». [Les enregistrements](http://cblog.culture.fr/en-video-les-enjeux-du-web-3-0-dans-le-secteur-culturel-retablir-la-confiance-dans-le-web/) devraient permettre aux différents acteurs de prendre l'envergure du projet. 
+Le 21 Mai au Ministere de la Culture dans le cadre du projet "Silicon Vallois a eu lieu une journée « les enjeux du Web 3.0 dans le secteur culturel – Rétablir la confiance dans le Web ». [Les enregistrements videos de la seance](http://cblog.culture.fr/en-video-les-enjeux-du-web-3-0-dans-le-secteur-culturel-retablir-la-confiance-dans-le-web/) devraient permettre a tout un chaqun de se retrouver dans le projet. En particulier la présentation ["Evolution de la structure et de la confiance dans le web"](http://www.dailymotion.com/video/kDZT4znnt2ms0S8e299) donne peut-etre la base la plus technique pour expliquer ce projet ci.
