@@ -16,7 +16,7 @@ It is based on W3C & IETF open standards:
 
 ## Organization
 
-* IRC channel: #rww on https://webchat.freenode.net/ ( recommended IRC client XChat on Linux, Pidgin on Windows)
+* chat about the projects here on [![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/read-write-web/rww-play?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
 * Mailing list: [co-operating-systems mailing list on google groups](https://groups.google.com/forum/?fromgroups#!forum/co-operating-systems)
 
 ## FAQ
