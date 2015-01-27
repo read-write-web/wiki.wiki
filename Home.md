@@ -18,7 +18,12 @@ It is based on W3C & IETF open standards:
 * [Linked Data Platform](http://www.w3.org/2012/ldp/wiki/Main_Page) adding the Read/Write dimension to the web
 
 The aim is to build a working and user friendly implementation in [Scala](http://scala-lang.org) and [Scala-JS](http://scala-js.org) - i.e. server and client side - so that we have the basic building blocks
-for co-operating systems .
+for co-operating systems . 
+
+The following presentation given at Scala eXchange in December 2014, gives the most recent complete overview of the whole project ( you need to create an account on the skillsmatter web site to see this
+( sigh ! ) )
+
+![skillsmatter video: building a secure social web using scala and scala-js](https://cloud.githubusercontent.com/assets/124506/5917678/facf06b0-a61f-11e4-97fd-2457f26a46b2.png)
 
 
 ## Participate
