@@ -12,9 +12,9 @@ It is based on W3C & IETF open standards:
 * [Hyper Text Transfer Protocol](http://tools.ietf.org/html/rfc2616) (HTTP)
 * X509 and [Transport Layer Security](http://tools.ietf.org/html/rfc5246) (available in all desktop browsers)
 * A set of draft standards developed by the [WebId Incubator Group at the W3C](http://www.w3.org/2005/Incubator/webid/spec/identity/) 
-** [WebID distributed identity and discovery](http://www.w3.org/2005/Incubator/webid/spec/identity/)
-** [authentication over TLS](http://www.w3.org/2005/Incubator/webid/spec/tls/)
-** [Web Access Control](http://www.w3.org/wiki/WebAccessControl)
+ * [WebID distributed identity and discovery](http://www.w3.org/2005/Incubator/webid/spec/identity/)
+ * [authentication over TLS](http://www.w3.org/2005/Incubator/webid/spec/tls/)
+ * [Web Access Control](http://www.w3.org/wiki/WebAccessControl)
 * [Linked Data Platform](http://www.w3.org/2012/ldp/wiki/Main_Page) adding the Read/Write dimension to the web
 
 The aim is to build a working and user friendly implementation in [Scala](http://scala-lang.org) and [Scala-JS](http://scala-js.org) - i.e. server and client side - so that we have the basic building blocks
