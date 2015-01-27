@@ -5,16 +5,23 @@ The Read-Write-Web Wiki is the place to find an overview of all the projects, wo
 We are building a secure social web platform, that will allow individuals and organisations to:
 * regain full control of their information
 * co-operate on a global scale without running into organisation boundaries
-* end fragmentation of information by linking rather than duplication
+* end fragmentation of information by linking to information with duplication taken care by a caching
+  framework
 
 It is based on W3C & IETF open standards:
 * [Hyper Text Transfer Protocol](http://tools.ietf.org/html/rfc2616) (HTTP)
-* X509 and [Transport Layer Security](http://tools.ietf.org/html/rfc5246) (available in all browsers)
-* [WebID authentication over TLS](https://dvcs.w3.org/hg/WebID/raw-file/tip/spec/index.html)
-* [Web Access Control](http://www.w3.org/wiki/WebAccessControl)
-* [Linked Data Platform](https://dvcs.w3.org/hg/ldpwg/raw-file/default/ldp.html)'s (RESTful Semantic Web)
+* X509 and [Transport Layer Security](http://tools.ietf.org/html/rfc5246) (available in all desktop browsers)
+* A set of draft standards developed by the [WebId Incubator Group at the W3C](http://www.w3.org/2005/Incubator/webid/spec/identity/) 
+** [WebID distributed identity and discovery](http://www.w3.org/2005/Incubator/webid/spec/identity/)
+** [authentication over TLS](http://www.w3.org/2005/Incubator/webid/spec/tls/)
+** [Web Access Control](http://www.w3.org/wiki/WebAccessControl)
+* [Linked Data Platform](http://www.w3.org/2012/ldp/wiki/Main_Page) adding the Read/Write dimension to the web
 
-## Organization
+The aim is to build a working and user friendly implementation in [Scala](http://scala-lang.org) and [Scala-JS](http://scala-js.org) - i.e. server and client side - so that we have the basic building blocks
+for co-operating systems .
+
+
+## Participate
 
 * chat about the projects here on [![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/read-write-web/rww-play?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
 * Mailing list: [co-operating-systems mailing list on google groups](https://groups.google.com/forum/?fromgroups#!forum/co-operating-systems)
@@ -62,7 +69,7 @@ To achieve these goals, we are developing a new generation of server application
 Our first workshop took place at the Mozilla offices in Paris between 25-29 November 2013.
 The following video in French gives a nice overview of what went on there.
 
-[![ScreenShot](https://raw.github.com/wiki/read-write-web/wiki/images/WeaveTheWebWeWant.jpg)](https://www.youtube.com/watch?v=k8yvu462yZ0)
+[![ScreenShot](https://raw.githubusercontent.com/wiki/read-write-web/wiki/images/WeaveTheWebWeWant.jpg)](https://www.youtube.com/watch?v=k8yvu462yZ0)
 
 See the [[Weave The Web We Want]] page for more information. 
 
