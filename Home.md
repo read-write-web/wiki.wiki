@@ -28,7 +28,8 @@ The following presentation given at Scala eXchange in December 2014, gives the m
 
 ## Participate
 
-* chat about the projects here on [![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/read-write-web/rww-play?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
+* chat about the projects here on [![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/read-write-web/chat?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
+* Kanban board: [![Stories in Ready](https://badge.waffle.io/read-write-web/rww-play.png?label=ready&title=Ready)](http://waffle.io/read-write-web/rww-play)
 * Mailing list: [co-operating-systems mailing list on google groups](https://groups.google.com/forum/?fromgroups#!forum/co-operating-systems)
 
 ## FAQ
